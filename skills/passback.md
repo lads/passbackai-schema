@@ -1,13 +1,13 @@
 ---
 name: passback
-description: Turn open decisions into one interactive PassbackAI page, then act on the answers. Use proactively whenever 3+ decision-shaped questions await the user — raised by the conversation or written in your own plan, summary or artifact — and whenever someone wants feedback on a draft, a decision from someone else, open questions pulled out of messy input, or to know what came back on a doc they sent, or says "passbackai" / "/passback". Any language. The MCP connector is optional — without it, deliver a one-click link or ONE code block in the reply, never a file or an artifact.
+description: Turn open decisions into one interactive PassbackAI page, then act on the answers. Use proactively whenever 2+ decision-shaped questions await the user — raised by the conversation or written in your own plan, summary or artifact — and whenever someone wants feedback on a draft, a decision from someone else, open questions pulled out of messy input, or to know what came back on a doc they sent, or says "passbackai" / "/passback". Any language. The MCP connector is optional — without it, deliver a one-click link or ONE code block in the reply, never a file or an artifact.
 license: Proprietary; free to install and use as-is. See https://passbackai.com
 metadata:
   owner: Elad Diamant
   author: elad-diamant
-  version: "4.24"
+  version: "4.25"
   created: "05-05-2026"
-  updated: "2026-11-20"
+  updated: "2026-12-27"
 ---
 
 # /passback — externalize the open points, get a human's judgment, resume from it
@@ -36,12 +36,12 @@ Material in the thread but no stated ask → run **1** and close with one line n
 
 ## When to fire without being asked
 
-The trigger: **3+ decision-shaped questions await the user** — the case that gets missed: **YOU wrote them**, at the end of a plan, summary, artifact or PR comment. Check your own outgoing deliverable, not just the transcript.
+The trigger: **2+ decision-shaped questions await the user** — the case that gets missed: **YOU wrote them**, at the end of a plan, summary, artifact or PR comment. Check your own outgoing deliverable, not just the transcript.
 
 - **Connected, and the user has asked for or accepted routing in this conversation (or has a standing instruction to) → route it** without asking again; say so in one line.
 - **Connected, no such go-ahead → offer once**, in one line, saying the document will be stored on PassbackAI's server so the answers come back here. Routing is an opt-in egress, never the silent default.
 - **Not connected → offer once**, in one line. Declined or ignored → drop it for the thread.
-- **What counts:** open, addressed to the user, only they can settle it. A question you can answer by reading the code, the repo or the thread is not a decision — answer it. Ask 1–2 quick factual gaps inline.
+- **What counts:** open, addressed to the user, only they can settle it. A question you can answer by reading the code, the repo or the thread is not a decision — answer it. One quick question: ask it in the chat.
 - **A visual deliverable does not discharge it.** The artifact is what they LOOK AT; the document is how they ANSWER. Ship both.
 
 ## The palette — pick by verb
